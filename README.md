@@ -58,61 +58,64 @@ From the 38 columns:
 **IV. Checking for Duplicates**  
 
 Check for Duplicates in the Shipment Account ID column.  
-<img width="800" height="480" alt="image" src="https://github.com/user-attachments/assets/5f57ff12-b5ca-4c7e-8e77-106f12c1a8f9" />
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/5f57ff12-b5ca-4c7e-8e77-106f12c1a8f9" />
 
 
 **V. Clean Text Columns**  
 
 **Shipment Account ID**  
-Apply Upper and Trim to the Shipment Account ID column  
-<img width="600" height="230" alt="image" src="https://github.com/user-attachments/assets/974da84a-d51f-4ac6-a1a1-884370afa96c" />  
+Apply Upper and Trim to the Shipment Account ID column.  
+<img width="700" height="250" alt="image" src="https://github.com/user-attachments/assets/974da84a-d51f-4ac6-a1a1-884370afa96c" />  
 Then, copy the contents of Column2 and paste them as values under Shipment Account ID. Delete Column1 and Column2 afterwards.
 
 **Product Name**  
-Trim Product Name  
-<img width="600" height="230" alt="image" src="https://github.com/user-attachments/assets/e958acd9-8bc2-4971-aa58-6591a24edf69" />  
+Trim Product Name.  
+<img width="780" height="280" alt="image" src="https://github.com/user-attachments/assets/e958acd9-8bc2-4971-aa58-6591a24edf69" />  
 Trim the Product Name in a new column, and paste it as values under Product Name. Then, delete Column1 afterwards.  
 
 **Product Category**  
-Standardize the values under the Product Category column  
-<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/d8a7b334-2da1-4afb-8b9d-63f91aaaa25a" />  
+Standardize the values under the Product Category column.  
+<img width="450" height="250" alt="image" src="https://github.com/user-attachments/assets/d8a7b334-2da1-4afb-8b9d-63f91aaaa25a" />  
 
 Fix “Med Equipment” and “Medical Equip.” to “Medical Equipment."  
-<img width="600" height="230" alt="image" src="https://github.com/user-attachments/assets/a7b0f617-db0e-4615-9c27-be96751c375a" />  
+<img width="820" height="350" alt="image" src="https://github.com/user-attachments/assets/a7b0f617-db0e-4615-9c27-be96751c375a" />  
 
-Apply Proper and Trim to the Product Category column  
+Apply Proper and Trim to the Product Category column.  
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/99605a81-9e13-4622-a8b8-61395c161017" />  
 Copy Column3 values and paste them as values under Product Category. Then, delete Column1, Column2, and Column3.
 
 **Product Subcategory, Seller, and Buyer**  
-Trim Product Subcategory, Seller, and Buyer  
-<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/a58c404c-9c9b-4b07-84f4-f6f81088aca2" />  
+Trim Product Subcategory, Seller, and Buyer.  
+<img width="900" height="550" alt="image" src="https://github.com/user-attachments/assets/a58c404c-9c9b-4b07-84f4-f6f81088aca2" />  
 Copy Column1, Column2, and Column3 values and paste them as values under Product Subcategory, Seller, and Buyer, respectively. Then, delete Column1, Column2, and Column3.  
 
 **Country of Origin**  
-Trim the Country of Origin column, standardize the values, and capitalize them using the Proper function  
-<img width="700" height="450" alt="image" src="https://github.com/user-attachments/assets/4f783f1b-b6f6-4b6b-8661-7fabd4399e11" />  
+Trim the Country of Origin column, standardize the values, and capitalize them using the Proper function.  
+<img width="600" height="70" alt="image" src="https://github.com/user-attachments/assets/e63594c5-76f5-4274-8f17-049bd48faba0" />  
+<img width="800" height="70" alt="image" src="https://github.com/user-attachments/assets/487924a2-f4fb-49bc-a79f-f09e2e45be6a" />  
+<img width="600" height="280" alt="image" src="https://github.com/user-attachments/assets/7b9350db-502c-4ca1-b923-223cb7256104" />  
+
 Then, copy Column3 values and paste them as values under Country of Origin. Then, delete Column1, Column2, and Column3.  
 
 **Country of Destination**  
-Trim the Country of Destination column, standardize the values, and capitalize them using the Proper function  
+Trim the Country of Destination column, standardize the values, and capitalize them using the Proper function.  
 <img width="700" height="500" alt="image" src="https://github.com/user-attachments/assets/95ab41a0-81c2-409a-ba2e-fb1f821cf47e" />  
 Then, copy Column3 values and paste them as values under Country of Destination. Then, delete Column1, Column2, and Column3.  
 
 **Transport Mode**  
-Trim the Transport Mode column and capitalize the values using the Proper function  
+Trim the Transport Mode column and capitalize the values using the Proper function.  
 <img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/9a62d2df-0899-468b-80e7-a1b54b628597" />  
 Then, copy Column2 values and paste them as values under Transport Mode. Then, delete Column1 and Column2.  
 
 **Incoterms**  
-Trim the Incoterms column, standardize the values, and make them uppercase  
-<img width="620" height="150" alt="image" src="https://github.com/user-attachments/assets/a2a90ac4-ca23-478d-8e29-7be78d4477c3" />  
-<img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/358b62e4-c72a-4b62-baa1-54e96a275912" />  
+Trim the Incoterms column, standardize the values, and make them uppercase.  
+<img width="750" height="150" alt="image" src="https://github.com/user-attachments/assets/a2a90ac4-ca23-478d-8e29-7be78d4477c3" />  
+<img width="500" height="320" alt="image" src="https://github.com/user-attachments/assets/358b62e4-c72a-4b62-baa1-54e96a275912" />  
 Then, copy Column3 values and paste them as values under Incoterms. Then, delete Column1, Column2, and Column3.  
 
 **Current Stakeholder**  
-Trim the Current Stakeholder column, standardize the values, and capitalize them using the Proper function  
-<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/b27d0c4b-4b19-4b91-93c5-c9466eaa7893" />  
+Trim the Current Stakeholder column, standardize the values, and capitalize them using the Proper function.  
+<img width="650" height="420" alt="image" src="https://github.com/user-attachments/assets/b27d0c4b-4b19-4b91-93c5-c9466eaa7893" />  
 Then, copy Column3 values and paste them as values under Current Stakeholder. Then, delete Column1, Column2, and Column3.  
 
 **VI. Clean Date Columns**  
@@ -127,14 +130,14 @@ Change the text-formatted dates to a date format.
 <img width="800" height="480" alt="image" src="https://github.com/user-attachments/assets/6c299f04-1cb8-4929-8093-34a79bd6167d" />  
 
 Use Text to Columns to make the dates right-aligned.  
-<img width="250" height="210" alt="image" src="https://github.com/user-attachments/assets/df61bafa-ffae-4eac-987e-a7b4bf67d6ca" />  
+<img width="200" height="180" alt="image" src="https://github.com/user-attachments/assets/df61bafa-ffae-4eac-987e-a7b4bf67d6ca" />  
 
 **Actual Delivery Date**  
 Change the text-formatted dates to a date format.  
 <img width="800" height="480" alt="image" src="https://github.com/user-attachments/assets/88c85c0d-49bb-425b-8390-2cf9a1644fcf" />  
 
 Use Text to Columns to make the dates right-aligned.  
-<img width="220" height="180" alt="image" src="https://github.com/user-attachments/assets/fadd4001-8224-461d-bc4e-96f141f980c1" />  
+<img width="200" height="180" alt="image" src="https://github.com/user-attachments/assets/fadd4001-8224-461d-bc4e-96f141f980c1" />  
 
 ### Exploratory Data Analysis  
 
@@ -144,8 +147,69 @@ Delivery Performance Status Distribution using a Pivot table
 ### Feature Engineering  
 
 **I. Delivery Variance (days) Calculation**  
-Delivery Variance (Days) = Actual Delivery Date - Expected Delivery Date  
-<img width="800" height="420" alt="image" src="https://github.com/user-attachments/assets/b3c03a86-16e8-4595-acf1-b1575a38069f" />
+<img width="580" height="30" alt="image" src="https://github.com/user-attachments/assets/6fc849f5-5edc-401f-948b-8e6fbe44eb27" />  
+<img width="800" height="380" alt="image" src="https://github.com/user-attachments/assets/b3c03a86-16e8-4595-acf1-b1575a38069f" />  
+
+From the Delivery Variance (days) results:  
+
+**II. Delivery Performance Status Classification**  
+- Early: negative delivery variance
+- On Time: zero delivery variance
+- Late: positive delivery variance  
+  _Positive delivery variance means a delivery delay, measured in days. This will be part of the analysis later on._
+  
+<img width="850" height="350" alt="image" src="https://github.com/user-attachments/assets/d4d681b3-e9c2-499c-8fe4-78abb662e33e" />  
+
+After importing the dataset into Power BI, check and convert data types. Then:  
+
+**III. Delivery Rate Calculations**  
+
+Create KPIs in Power BI to show delivery rates.  
+<img width="420" height="150" alt="image" src="https://github.com/user-attachments/assets/caa0c241-292f-433d-b2b1-da73b90459eb" />  
+
+## Data Visualizations & Key Insights  
+
+<img width="1000" height="600" alt="dashboard" src="https://github.com/user-attachments/assets/1de74c4b-ae72-4bb4-9dbc-8bae5b9e556b" />  
+
+**Monthly On-Time Delivery Rates**  
+The monthly on-time delivery rates in 2025 are higher compared to those of 2024, except in the months of June, August, and October. Given that the overall 2025 on-time delivery rate is 80%, more medical shipments were delivered on time, but it still has not reached the 90% target.  
+
+**Delivery Performance Status**  
+Looking at the bigger picture, the delivery performance status distribution of medical supply and equipment shipments consists of three types of deliveries: on-time, late, and early. Of 196 shipments in 2025, 157 or 80.1% were delivered on time, 14.8% were delivered late, and 5.1% were delivered early.  
+
+**Delivery Performance by Transport Mode**  
+When it comes to transport modes, Sea Freight had the most on-time deliveries (46 medical shipments) and the fewest late deliveries. It performed well compared to other transport modes. Road transport mostly delivered medical supplies and equipment late and only delivered 33 shipments on time. This suggests further investigation into its delivery performance.  
+
+**Average Days Late by Seller**  
+Among the sellers, Orion Medical Exporters delivered medical supplies and equipment an average of 29 days later than their expected delivery dates. Apex Clinical Products comes in second at 26 days late on average. These numbers represent long delivery delays, which should be treated with urgency.  
+
+**Average Days Late by Country of Destination**  
+Regarding the country of destination, Vietnam experienced the most delivery delays, with an average of 23 days. Medical shipments were delivered to Indonesia an average of 22 days later than expected. This could require examining the supply chain processes in the destination countries.  
+
+**Top 10 Products by Average Delivery Delay (days)**  
+Of the top 10 products with the highest average delivery delay, the top 1 product, Portable Ultrasound System, was delivered an average of 36 days late. This was followed by an Oxygen Concentrator and Wound Dressing Kits. Product-related factors associated with these delays should be looked into.  
+
+## Recommendations  
+
+**"Deliver right. Deliver results."**  
+
+The strategic recommendations derived from the analysis are to:  
+- Streamline logistics processes in destination countries through proper coordination
+- Improve business relationships with sellers and relevant stakeholders
+- Investigate issues in modes of transportation with more late shipments and fewer on-time shipments
+- Examine product-related factors associated with delivery delays to ensure quality and speed in service
+
+These are action plans to reduce delivery delays and increase the on-time delivery rate to 90%.
+
+
+
+
+
+
+
+
+
+
 
 
 
