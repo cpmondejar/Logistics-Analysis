@@ -1,5 +1,5 @@
-# Medical Logistics Delivery Performance Analysis  
-<img width="1020" height="580" alt="dashboard" src="https://github.com/user-attachments/assets/bad3d72a-a82b-45e0-aab0-551047ca6a2e" />  
+# Medical Logistics Delivery Performance Analysis   
+<img width="1020" height="580" alt="dashboard" src="https://github.com/user-attachments/assets/64172614-8d04-4a73-b7d5-d32a38492884" />  
 
 ## Project Overview
 The project centers on the analysis of logistics delivery performance for medical supplies and equipment. The objective is to analyze medical shipment data and uncover insights to address delivery delays in the healthcare supply chain.
@@ -115,6 +115,9 @@ Create KPIs in Power BI to show delivery rates.
 <img width="420" height="150" alt="image" src="https://github.com/user-attachments/assets/caa0c241-292f-433d-b2b1-da73b90459eb" />  
 
 ## Data Visualizations & Key Insights  
+<img width="695" height="390" alt="Monthly On-Time Delivery Rates" src="https://github.com/user-attachments/assets/262355e4-8326-4424-965a-788db55033d8" />  
+
+Most monthly on-time delivery rates in 2025 are higher compared to those of 2024, except in the months of June, August, and October. Given that the overall 2025 on-time delivery rate is 80%, more medical shipments were indeed delivered on time, but it still has not reached the 90% target.  
 
 <img width="695" height="390" alt="Delivery Performance Status" src="https://github.com/user-attachments/assets/ac267b76-7d24-4f78-b2bd-9344045d9f66" />  
 
@@ -122,19 +125,15 @@ The delivery performance status distribution of medical supply and equipment shi
 
 <img width="695" height="390" alt="Delivery Performance by Transport Mode" src="https://github.com/user-attachments/assets/d5b2c13a-887a-49c6-ab50-a0741be77012" />  
 
-When it comes to transport modes, sea freight had the most on-time deliveries (46 medical shipments) and the fewest late deliveries. It performed well compared to other transport modes. Road transport mostly delivered medical supplies and equipment late and only delivered 33 shipments on time. This suggests further investigation into its delivery performance.  
-
-<img width="695" height="390" alt="Monthly On-Time Delivery Rates" src="https://github.com/user-attachments/assets/262355e4-8326-4424-965a-788db55033d8" />  
-
-Most monthly on-time delivery rates in 2025 are higher compared to those of 2024, except in the months of June, August, and October. Given that the overall 2025 on-time delivery rate is 80%, more medical shipments were indeed delivered on time, but it still has not reached the 90% target.  
+When it comes to transport modes, sea freight had the most on-time deliveries (46 medical shipments) and the fewest late deliveries. It performed well compared to other transport modes. Road transport mostly delivered medical supplies and equipment late and only delivered 33 shipments on time. This suggests further investigation into its delivery performance.    
 
 <img width="695" height="390" alt="Average Days Late by Seller" src="https://github.com/user-attachments/assets/f6b5e995-9c2a-4a52-9806-dd74d892f1b4" />  
 
-Among the sellers, Orion Medical Exporters delivered medical supplies and equipment an average of 29 days later than their expected delivery dates. Apex Clinical Products comes in second at 26 days late on average. These numbers represent long delivery delays, which should be treated with urgency.  
+Among the sellers, Orion Medical Exporters delivered medical supplies and equipment an average of 29 days later than their expected delivery dates. Apex Clinical Products comes in second at 26 days late on average.  
 
 <img width="695" height="390" alt="Average Days Late by Country of Destination" src="https://github.com/user-attachments/assets/05b82136-e471-46af-8a65-988504be8cb9" />  
 
-Regarding the country of destination, Vietnam experienced the most delivery delays, with an average of 23 days. Medical shipments were delivered to Indonesia an average of 22 days later than expected. This could require examining the supply chain processes in the destination countries.  
+Regarding the country of destination, Vietnam experienced the most delivery delays, with an average of 23 days. Medical shipments were delivered to Indonesia an average of 22 days later than expected. These numbers represent long delivery delays, which should be treated with urgency.  
 
 <img width="695" height="390" alt="Top 10 Products by Average Delivery Delay (days)" src="https://github.com/user-attachments/assets/07f21637-1078-4f1e-a8af-df3e67a6ef04" />  
 
