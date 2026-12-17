@@ -58,7 +58,7 @@ In Excel, all missing values/blank cells are highlighted in red. The blank cells
 **IV. Checking for Duplicates**  
 
 Check for Duplicates in the Shipment Account ID column.  
-<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/5f57ff12-b5ca-4c7e-8e77-106f12c1a8f9" />  
+<img width="820" height="450" alt="image" src="https://github.com/user-attachments/assets/5f57ff12-b5ca-4c7e-8e77-106f12c1a8f9" />  
 
 **V. Clean Text Columns**  
 
@@ -92,7 +92,7 @@ The same data cleaning activities were done to the Shipment Date and Actual Deli
 ### Exploratory Data Analysis  
 
 Delivery Performance Status Distribution using a Pivot Table  
-<img width="500" height="150" alt="image" src="https://github.com/user-attachments/assets/c1d27f64-2cc5-4024-ba0c-645d20c936a2" />  
+<img width="600" height="150" alt="image" src="https://github.com/user-attachments/assets/b30a68a7-8117-4fbc-b0a3-b32753de2400" />  
 
 ### Feature Engineering  
 
@@ -129,7 +129,7 @@ When it comes to transport modes, sea freight had the most on-time deliveries (4
 
 <img width="695" height="390" alt="Average Days Late by Seller" src="https://github.com/user-attachments/assets/f6b5e995-9c2a-4a52-9806-dd74d892f1b4" />  
 
-Among the sellers, Orion Medical Exporters delivered medical supplies and equipment an average of 29 days later than their expected delivery dates. Apex Clinical Products comes in second at 26 days late on average.  
+Among the sellers, Orion Medical Exporters delivered medical supplies and equipment an average of 29 days later than their expected delivery dates. Apex Clinical Products came in second at 26 days late on average.  
 
 <img width="695" height="390" alt="Average Days Late by Country of Destination" src="https://github.com/user-attachments/assets/05b82136-e471-46af-8a65-988504be8cb9" />  
 
@@ -145,10 +145,10 @@ Of the top 10 products with the highest average delivery delay, the top 1 produc
 **"Deliver right. Deliver results."**  
 
 The strategic recommendations derived from the analysis are to:  
-- Implement thorough shipment tracking and proactive 3PL coordination, and provide real-time status reports to buyers once the shipments have reached destination countries
-- Review seller preparation, product availability, and dispatch schedules, and communicate concerns about delivery delays
-- Investigate transportation scheduling in transport modes with more late shipments and fewer on-time shipments
-- Prioritize products with longer delivery delays by providing earlier escalation to 3PL providers
+- Implement thorough shipment tracking and proactive 3PL coordination, and provide real-time status reports to buyers once the shipments have reached destination countries.
+- Review seller preparation, product availability, and dispatch schedules, and communicate concerns about delivery delays.
+- Investigate transportation scheduling in transport modes with more late shipments and fewer on-time shipments.
+- Prioritize products with longer delivery delays by providing earlier escalation to 3PL providers.
 
 These are action plans to reduce delivery delays and increase the on-time delivery rate to 90%.
 
