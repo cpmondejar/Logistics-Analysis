@@ -145,8 +145,8 @@ Of the top 10 products, the Portable Ultrasound System had the highest average d
 **"Deliver right. Deliver results."**  
 
 The strategic recommendations derived from the analysis are to:  
-- Implement close shipment monitoring and provide real-time status reports to buyers once the shipments have reached destination countries.
-- Review the seller's order preparation, product availability, and dispatch schedules, and communicate concerns about delivery delays.
+- Implement close shipment monitoring and provide status reports to buyers at important shipment stages and whenever a shipment encounters a potential delay.  
+- Review the seller's order preparation, product availability, and dispatch schedules, and communicate concerns about delivery delays.  
 - Investigate transportation scheduling in transport modes with more late shipments and fewer on-time shipments.
 - Prioritize products with longer delivery delays by providing earlier escalation to 3PL providers.
 
