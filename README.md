@@ -82,12 +82,12 @@ Date column values were cleaned by choosing the appropriate date format and usin
 
 **Expected Delivery Date**  
 Change the text-formatted dates to a date format.  
-<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/6c299f04-1cb8-4929-8093-34a79bd6167d" />  
+<img width="820" height="450" alt="image" src="https://github.com/user-attachments/assets/6c299f04-1cb8-4929-8093-34a79bd6167d" />  
 
 Use Text to Columns to make the dates right-aligned.  
 <img width="200" height="180" alt="image" src="https://github.com/user-attachments/assets/df61bafa-ffae-4eac-987e-a7b4bf67d6ca" />  
 
-The same data cleaning activities were done to the Shipment Date and Actual Delivery Date columns.  
+The same data cleaning techniques were applied to the Shipment Date and Actual Delivery Date columns.  
 
 ### Exploratory Data Analysis  
 
@@ -117,7 +117,7 @@ Create KPIs in Power BI to show delivery rates.
 ## Data Visualizations & Key Insights  
 <img width="695" height="390" alt="Monthly On-Time Delivery Rates" src="https://github.com/user-attachments/assets/262355e4-8326-4424-965a-788db55033d8" />  
 
-Most monthly on-time delivery rates in 2025 are higher compared to those of 2024, except in the months of June, August, and October. Given that the overall 2025 on-time delivery rate is 80%, more medical shipments were indeed delivered on time, but it still has not reached the 90% target.  
+Most monthly on-time delivery rates in 2025 are higher than those in 2024, but some performed worse in the months of June, August, and October. Although more medical shipments were delivered on time in 2025, the rate still has not reached the 90% target.  
 
 <img width="695" height="390" alt="Delivery Performance Status" src="https://github.com/user-attachments/assets/ac267b76-7d24-4f78-b2bd-9344045d9f66" />  
 
@@ -125,7 +125,7 @@ The delivery performance status distribution of medical supply and equipment shi
 
 <img width="695" height="390" alt="Delivery Performance by Transport Mode" src="https://github.com/user-attachments/assets/d5b2c13a-887a-49c6-ab50-a0741be77012" />  
 
-When it comes to transport modes, sea freight had the most on-time deliveries (46 medical shipments) and the fewest late deliveries. It performed well compared to other transport modes. Road transport mostly delivered medical supplies and equipment late and only delivered 33 shipments on time. This suggests further investigation into its delivery performance.    
+When it comes to transport modes, sea freight performed better compared to other transport modes, with 46 medical shipments delivered on time and 4 late deliveries. Road transport had the fewest on-time shipments and the most late shipments.     
 
 <img width="695" height="390" alt="Average Days Late by Seller" src="https://github.com/user-attachments/assets/f6b5e995-9c2a-4a52-9806-dd74d892f1b4" />  
 
@@ -133,11 +133,11 @@ Among the sellers, Orion Medical Exporters delivered medical supplies and equipm
 
 <img width="695" height="390" alt="Average Days Late by Country of Destination" src="https://github.com/user-attachments/assets/05b82136-e471-46af-8a65-988504be8cb9" />  
 
-Regarding the country of destination, Vietnam experienced the most delivery delays, with an average of 23 days. Medical shipments were delivered to Indonesia an average of 22 days later than expected. These numbers represent long delivery delays, which should be treated with urgency.  
+By country of destination, Vietnam had the longest delays, averaging 23 days, while Indonesia came next at 22 days. These long delivery delays should be treated with urgency.  
 
 <img width="695" height="390" alt="Top 10 Products by Average Delivery Delay (days)" src="https://github.com/user-attachments/assets/07f21637-1078-4f1e-a8af-df3e67a6ef04" />  
 
-Of the top 10 products with the highest average delivery delay, the top 1 product, Portable Ultrasound System, was delivered an average of 36 days late. This was followed by an Oxygen Concentrator and Wound Dressing Kits.
+Of the top 10 products, the Portable Ultrasound System had the highest average delivery delay, at 36 days. This was followed by an Oxygen Concentrator and Wound Dressing Kits. 
 
 
 ## Recommendations  
@@ -145,8 +145,8 @@ Of the top 10 products with the highest average delivery delay, the top 1 produc
 **"Deliver right. Deliver results."**  
 
 The strategic recommendations derived from the analysis are to:  
-- Implement thorough shipment tracking and proactive 3PL coordination, and provide real-time status reports to buyers once the shipments have reached destination countries.
-- Review seller preparation, product availability, and dispatch schedules, and communicate concerns about delivery delays.
+- Implement close shipment monitoring and provide real-time status reports to buyers once the shipments have reached destination countries.
+- Review the seller's order preparation, product availability, and dispatch schedules, and communicate concerns about delivery delays.
 - Investigate transportation scheduling in transport modes with more late shipments and fewer on-time shipments.
 - Prioritize products with longer delivery delays by providing earlier escalation to 3PL providers.
 
